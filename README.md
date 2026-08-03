@@ -1,80 +1,65 @@
-⚡ YouTube AI Comment Triage & Sponsor Alert Bot
-Automated Creator Community Management powered by Groq LPU Speed and YouTube Data API v3.
+# ⚡ YouTube AI Comment Triage & Sponsor Alert Bot
 
-🎯 The Problem
-As YouTube channels scale, comment sections quickly become unmanageable:
+> **Automated Creator Community Management powered by Groq LPU Speed and YouTube Data API v3.**
 
-Lost Revenue: High-value brand deals, sponsorship inquiries, and collaboration requests get buried beneath thousands of casual comments and spam.
+---
 
-Missed Feedback: Urgent bug reports (e.g., "audio cuts out at 3:12") go unnoticed during the crucial first hours of a video upload.
+## 🎯 The Problem
 
-Time Drain: Creators and community managers spend hours manually scrolling through comments to draft routine responses.
+As a YouTube channel grows, managing the comment section becomes a major operational bottleneck:
+* **Lost Revenue:** High-value brand deals, sponsorship inquiries, and collaboration offers get buried beneath thousands of casual comments, emoji spam, and self-promotions.
+* **Missed Feedback:** Urgent video issues (e.g., *"audio cuts out at 3:12"* or broken links) go unnoticed during the critical first few hours after an upload.
+* **Time Drain:** Creators and community managers spend hours scrolling through repetitive comments just to write basic replies.
 
-🚀 The Solution
-The YouTube AI Comment Triage Bot automatically fetches top-level video comments using the YouTube Data API v3 and processes them at sub-second speeds using Groq's Llama-3.3-70b-versatile model.
+---
 
-Key Capabilities
-Sub-Second Intent Classification: Instantly categorizes incoming comments into SPONSOR_INQUIRY, BUG_REPORT, CONTENT_IDEA, GENERAL, or SPAM.
+## 🚀 The Solution
 
-Smart Priority Flagging: Automatically tags urgent sponsor requests and critical video issues as HIGH PRIORITY.
+The **YouTube AI Comment Triage Bot** connects the **YouTube Data API v3** with **Groq's Llama 3.3 (70B)** model to fetch, analyze, classify, and summarize hundreds of comments in sub-second speeds.
 
-AI Draft Response Generation: Generates contextual, ready-to-post draft replies for non-spam comments to streamline community engagement.
+### ✨ Key Features
+* **⚡ Sub-Second Intent Classification:** Automatically categorizes comments into `SPONSOR_INQUIRY`, `BUG_REPORT`, `CONTENT_IDEA`, `GENERAL`, or `SPAM`.
+* **🚨 Priority Flagging:** Automatically tags potential brand deals and critical technical feedback as **HIGH PRIORITY**.
+* **💬 AI Draft Replies:** Generates natural, ready-to-use draft responses for genuine comments to accelerate community engagement.
+* **📥 One-Click CSV Export:** Download triaged reports directly as a CSV file for team review or CRM integration.
 
-One-Click CSV Export: Export triaged community reports for offline review or CRM tracking.
+---
+## 🛠️ Quickstart & Local Setup
 
-🏗️ Architecture & Tech Stack
-┌─────────────────────────┐      ┌──────────────────────────────┐
-│  YouTube Data API v3    │      │    Streamlit Dashboard       │
-│  (Fetches Raw Comments) │ ───► │  (User Frontend & CSV Export)│
-└─────────────────────────┘      └──────────────┬───────────────┘
-                                                │
-                                                ▼
-                                 ┌──────────────────────────────┐
-                                 │     Groq API (Llama 3.3)     │
-                                 │ (Structured JSON Inference) │
-                                 └──────────────────────────────┘
-Frontend: Streamlit
+### 1. Prerequisites
+* **Python 3.9+**
+* **Groq API Key** (Free from [Groq Console](https://console.groq.com/))
+* **YouTube Data API v3 Key** (Free from [Google Cloud Console](https://console.cloud.google.com/))
 
-Backend / Scripting: Python 3.10+
+### 2. Installation
 
-AI & LLM Inference: Groq API (llama-3.3-70b-versatile)
-
-Data Sources: Google Cloud Platform — YouTube Data API v3
-
-🛠️ Quickstart & Local Setup
-1. Prerequisites
-Python 3.9 or higher
-
-Groq API Key
-
-YouTube Data API v3 Key
-
-2. Installation
 Clone the repository and install dependencies:
 
-Bash
-git clone https://github.com/YOUR_USERNAME/youtube-comment-triage.git
-cd youtube-comment-triage
+git clone [https://github.com/namanyawalkar2006/Youtube-Automation.git](https://github.com/namanyawalkar2006/Youtube-Automation.git)
+cd Youtube-Automation
 pip install -r requirements.txt
-3. Environment Configuration
+
+### 3. Environment Setup
 Create a .env file in the project root directory:
 
 Code snippet
 YOUTUBE_API_KEY="your_youtube_api_key_here"
 GROQ_API_KEY="your_groq_api_key_here"
-4. Run the Application
+
+### 4. Launch the Application
 Bash
 streamlit run app.py
-📸 Usage
-Open the web interface at http://localhost:8501.
 
-Enter any active YouTube Video ID or full URL.
+### 📸 How to Use
+Open http://localhost:8501 in your browser.
+
+Enter any active YouTube Video ID or full video URL.
 
 Click Analyze Comments.
 
-View real-time category counts, high-priority sponsor alerts, generated reply drafts, and export your report via CSV.
+View categorized sponsor alerts, generated reply drafts, and export your report via CSV.
 
-👥 Team Info
-Developer: Naman K Yawalkar
+### 👤 Author
+Naman K Yawalkar — Full-Stack Development, API Integration, and Prompt Engineering
 
-Role: Full-Stack Development, API Integration, and Prompt Engineering
+GitHub: @namanyawalkar2006
