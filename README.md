@@ -22,7 +22,8 @@ The **YouTube AI Comment Triage Bot** connects the **YouTube Data API v3** with 
 * **🚨 Priority Flagging:** Automatically tags potential brand deals and critical technical feedback as **HIGH PRIORITY**.
 * **💬 AI Draft Replies:** Generates natural, ready-to-use draft responses for genuine comments to accelerate community engagement.
 * **📥 One-Click CSV Export:** Download triaged reports directly as a CSV file for team review or CRM integration.
-
+  
+[![YouTube AI Comment Triage Bot Demo](https://img.youtube.com/vi/zWlq5NTGeiE/maxresdefault.jpg)](https://www.youtube.com/watch?v=zWlq5NTGeiE)
 ---
 ## 🛠️ Quickstart & Local Setup
 
